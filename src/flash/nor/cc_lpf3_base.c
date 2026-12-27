@@ -42,7 +42,7 @@ int cc_lpf3_base_flash_bank_command( struct flash_bank *bank)
         return ERROR_FAIL;
     }
 
-    cc_lpf3_info = calloc(sizeof(struct cc_lpf3_flash_bank), 1);
+    cc_lpf3_info = calloc(1, sizeof(struct cc_lpf3_flash_bank));
     if (!cc_lpf3_info) {
         LOG_ERROR("%s: Out of memory for cc_lpf3_info!", __func__);
         return ERROR_FAIL;
